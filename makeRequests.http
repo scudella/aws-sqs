@@ -1,0 +1,9 @@
+@URL = https://9h6244r8lh.execute-api.sa-east-1.amazonaws.com/prod/orders
+
+### Create Order
+POST {{URL}}
+Content-Type: application/json
+
+{
+    "orderId": "123"
+}
